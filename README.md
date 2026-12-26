@@ -1,5 +1,8 @@
 # Apple Maze Generator
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize difficulty, leaf title, prompt, answer key & themes
 
 Create charming, print-ready apple maze worksheets for kids in seconds right from your browser—no design software required. **Apple Maze Generator** builds solvable concentric apple-shaped mazes where a smiling worm searches for its way out of the apple, with adjustable difficulty levels, one-click new maze patterns, an optional Answer Key page, customizable worksheet labels, four curated print themes, and crisp US Letter or A4 vector PDF export.
