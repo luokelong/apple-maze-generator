@@ -1,0 +1,8 @@
+{
+  "name": "Apple Maze Generator",
+  "description": "Customize difficulty, leaf title, prompt, answer key & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
